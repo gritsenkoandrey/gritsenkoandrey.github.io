@@ -169,7 +169,20 @@ img { max-width: 100%; }
 .hero-lead {
   max-width: 60ch;
   font-size: 1.08rem;
+  margin-bottom: 16px;
+}
+
+.hero-solo {
+  max-width: 60ch;
+  font-size: 1.08rem;
   margin-bottom: 32px;
+}
+.hero-solo a { font-weight: 600; }
+.hero-solo a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.hero-solo a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
 .hero-actions {
@@ -259,7 +272,7 @@ img { max-width: 100%; }
 
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
   gap: 18px;
 }
 
@@ -290,6 +303,11 @@ img { max-width: 100%; }
   border-radius: 999px;
   padding: 5px 12px;
   white-space: nowrap;
+}
+
+.skill-card .tag {
+  white-space: normal;
+  border-radius: 16px;
 }
 
 /* ---------- Timeline ---------- */
