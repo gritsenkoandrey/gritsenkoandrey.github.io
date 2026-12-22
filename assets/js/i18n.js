@@ -7,7 +7,6 @@
       'nav.games': 'Games',
       'nav.ai': 'AI Games',
       'nav.projects': 'Projects',
-      'nav.play': 'Play',
       'nav.education': 'Education',
       'nav.contact': 'Contact',
 
@@ -118,18 +117,6 @@
       'proj5.desc': 'A UI Toolkit–based PlayerPrefs editor and viewer for the Unity Editor — a real production tool, not a demo.',
       'proj6.desc': 'A simple, reliable backend for game apps: authentication, authorization and game‑progress persistence.',
 
-      'play.eyebrow': '🎮 A quick break',
-      'play.title': "I Build Games — Here's One",
-      'play.sub': 'A tiny Pong, made with plain Canvas &amp; JS, no engine, no dependencies. Move your mouse or finger over the board — first to 3 wins.',
-
-      'game.hint': 'Mouse / touch to move · Arrow keys also work',
-      'game.restart': 'Restart',
-      'game.start': '▶ Start Game',
-      'game.resume': '▶ Resume Game',
-      'game.win': 'You win! 🎉',
-      'game.lose': 'AI wins — rematch?',
-      'game.replayHint': 'Click the board or press Restart to play again',
-
       'edu.title': 'Education &amp; Courses',
       'edu.card1.title': 'Education',
       'edu.card1.school': '<strong>Moscow Financial and Industrial Academy</strong><br>Bachelor\'s Degree, Management',
@@ -156,7 +143,6 @@
       'nav.games': 'Игры',
       'nav.ai': 'AI‑игры',
       'nav.projects': 'Проекты',
-      'nav.play': 'Игра',
       'nav.education': 'Образование',
       'nav.contact': 'Контакты',
 
@@ -266,18 +252,6 @@
       'proj3.desc': 'Мобильная match-3 игра на архитектуре ECS + dependency injection.',
       'proj5.desc': 'Редактор и просмотрщик PlayerPrefs для Unity Editor на UI Toolkit — реальный продакшн-инструмент, а не демо.',
       'proj6.desc': 'Простой и надёжный бэкенд для игровых приложений: аутентификация, авторизация и сохранение прогресса.',
-
-      'play.eyebrow': '🎮 Небольшой перерыв',
-      'play.title': 'Я делаю игры — вот одна из них',
-      'play.sub': 'Мини-понг на чистом Canvas и JS, без движка и зависимостей. Двигайте мышью или пальцем над полем — до 3 очков.',
-
-      'game.hint': 'Мышь / тач для движения · Стрелки тоже работают',
-      'game.restart': 'Заново',
-      'game.start': '▶ Начать игру',
-      'game.resume': '▶ Продолжить игру',
-      'game.win': 'Вы победили! 🎉',
-      'game.lose': 'Победа бота — реванш?',
-      'game.replayHint': 'Кликните по полю или нажмите «Заново», чтобы сыграть ещё раз',
 
       'edu.title': 'Образование и курсы',
       'edu.card1.title': 'Образование',

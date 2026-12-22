@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Press+Start+2P&family=Chakra+Petch:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -24,7 +24,6 @@
       <a href="#games" data-i18n="nav.games">Games</a>
       <a href="#ai-games" data-i18n="nav.ai">AI Games</a>
       <a href="#projects" data-i18n="nav.projects">Projects</a>
-      <a href="#play" data-i18n="nav.play">Play</a>
       <a href="#education" data-i18n="nav.education">Education</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
@@ -517,30 +516,6 @@
     </div>
   </section>
 
-  <section class="section" id="play">
-    <div class="wrap">
-      <p class="eyebrow reveal" data-i18n="play.eyebrow">🎮 A quick break</p>
-      <h2 class="section-title reveal" data-i18n="play.title">I Build Games — Here's One</h2>
-      <p class="section-sub reveal" data-i18n="play.sub">A tiny Pong, made with plain Canvas &amp; JS, no engine, no dependencies. Move your mouse or finger over the board — first to 3 wins.</p>
-
-      <div class="game-wrap reveal">
-        <div class="game-hud">
-          <span class="game-score" id="scorePlayer">0</span>
-          <span class="game-hud-sep">:</span>
-          <span class="game-score" id="scoreAi">0</span>
-        </div>
-        <div class="game-canvas-wrap">
-          <canvas id="pong" width="640" height="360" aria-label="Pong game — move your mouse or finger to control the left paddle"></canvas>
-          <button class="btn btn-primary game-start-btn" id="pongStart" type="button" data-i18n="game.start">▶ Start Game</button>
-        </div>
-        <div class="game-controls">
-          <p class="game-hint" data-i18n="game.hint">Mouse / touch to move · Arrow keys also work</p>
-          <button class="btn btn-ghost" id="pongRestart" type="button" data-i18n="game.restart">Restart</button>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section class="section section-alt" id="education">
     <div class="wrap">
       <h2 class="section-title reveal" data-i18n="edu.title">Education &amp; Courses</h2>
@@ -594,6 +569,5 @@
 
 <script src="assets/js/i18n.js"></script>
 <script src="assets/js/main.js"></script>
-<script src="assets/js/pong.js"></script>
 </body>
 </html>
