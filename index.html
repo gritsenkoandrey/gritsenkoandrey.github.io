@@ -22,6 +22,7 @@
       <a href="#skills" data-i18n="nav.skills">Skills</a>
       <a href="#experience" data-i18n="nav.experience">Experience</a>
       <a href="#games" data-i18n="nav.games">Games</a>
+      <a href="#ai-games" data-i18n="nav.ai">AI Games</a>
       <a href="#projects" data-i18n="nav.projects">Projects</a>
       <a href="#play" data-i18n="nav.play">Play</a>
       <a href="#education" data-i18n="nav.education">Education</a>
@@ -388,7 +389,46 @@
     </div>
   </section>
 
-  <section class="section section-alt" id="projects">
+  <section class="section section-alt" id="ai-games">
+    <div class="wrap">
+      <h2 class="section-title reveal" data-i18n="ai.title">Solo Game Development with AI</h2>
+      <p class="section-sub reveal" data-i18n="ai.sub">I build games solo, from idea to finished build, covering game design, 2D and 3D art, and code with the help of AI agents. To do that, I orchestrate their work and create my own tools.</p>
+
+      <div class="ai-grid reveal">
+
+        <article class="project-card ai-card">
+          <img class="ai-cover" src="assets/images/games/clay-match-cover.jpg" alt="Clay Match cover: three smiling clay blocks stacked in a greenhouse" data-i18n-alt="ai.clay.alt" width="960" height="504" loading="lazy">
+          <div class="project-head">
+            <h3>Clay Match</h3>
+          </div>
+          <p data-i18n="ai.clay.desc">A match‑3 puzzle about emptying the whole board: swap clay characters or slide them into free cells, planning around gravity and a limited number of moves.</p>
+          <a class="btn btn-primary ai-play" href="https://playgama.com/game/ek7inlasze7ryy" target="_blank" rel="noopener" data-i18n="ai.play">Play on Playgama →</a>
+        </article>
+
+        <article class="project-card ai-card">
+          <img class="ai-cover" src="assets/images/games/harbor-jam-cover.jpg" alt="Harbor Jam cover: an orange tugboat and other toy‑like ships on a water grid" data-i18n-alt="ai.harbor.alt" width="960" height="504" loading="lazy">
+          <div class="project-head">
+            <h3>Harbor Jam</h3>
+          </div>
+          <p data-i18n="ai.harbor.desc">A logic puzzle set in a crowded harbor: each ship sails only where its bow points, so you need to work out the order that frees them all, against the clock.</p>
+          <a class="btn btn-primary ai-play" href="https://playgama.com/game/ehego2ix2ir43v" target="_blank" rel="noopener" data-i18n="ai.play">Play on Playgama →</a>
+        </article>
+
+        <article class="project-card ai-tool">
+          <div class="project-head">
+            <h3>AI Auto Tester</h3>
+          </div>
+          <p data-i18n="ai.tester.desc">An LLM agent that plays a Unity game in Play Mode, catches errors and writes a report with per‑level analytics. A solver can take over complex levels.</p>
+          <div class="tags">
+            <span class="tag">Unity</span><span class="tag">C#</span><span class="tag">OpenAI</span><span class="tag">Python</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
     <div class="wrap">
       <h2 class="section-title reveal" data-i18n="projects.title">Open‑Source Projects</h2>
       <p class="section-sub reveal" data-i18n="projects.sub">A selection from my GitHub — architecture, tooling and multiplayer.</p>
@@ -397,15 +437,26 @@
 
         <article class="project-card">
           <div class="project-head">
-            <h3>Top‑Down Shooter (Unity)</h3>
-            <a href="https://github.com/gritsenkoandrey/top-down-shooter-unity" target="_blank" rel="noopener">↗</a>
+            <h3>Crewboard</h3>
+            <a href="https://github.com/gritsenkoandrey/crewboard" target="_blank" rel="noopener">↗</a>
           </div>
-          <p data-i18n="proj1.desc">A top‑down shooter built with Addressables, VContainer, UniTask, UniRx, Cinemachine, DOTween, NavMesh and URP.</p>
+          <p data-i18n="proj7.desc">A desktop task tracker for people and AI agents: a Kanban board, Markdown docs and a CLI agents use to claim tasks and submit reports. All data stays local.</p>
           <div class="tags">
-            <span class="tag">VContainer</span><span class="tag">Addressables</span><span class="tag">UniTask</span>
-            <span class="tag">NavMesh</span><span class="tag">URP</span>
+            <span class="tag">Tauri</span><span class="tag">Rust</span><span class="tag">React</span><span class="tag">CLI</span>
           </div>
-          <a class="project-link" href="https://github.com/gritsenkoandrey/top-down-shooter-unity" target="_blank" rel="noopener" data-i18n="proj.link">View on GitHub →</a>
+          <a class="project-link" href="https://github.com/gritsenkoandrey/crewboard" target="_blank" rel="noopener" data-i18n="proj.link">View on GitHub →</a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-head">
+            <h3>Mini IDE for Orca</h3>
+            <a href="https://github.com/gritsenkoandrey/orca-mini-ide" target="_blank" rel="noopener">↗</a>
+          </div>
+          <p data-i18n="proj8.desc">An Orca plugin with a script tree, search, Rider‑style C# navigation and one‑click sharing of code with an agent's chat. Built for Unity projects.</p>
+          <div class="tags">
+            <span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">Orca Plugin</span>
+          </div>
+          <a class="project-link" href="https://github.com/gritsenkoandrey/orca-mini-ide" target="_blank" rel="noopener" data-i18n="proj.link">View on GitHub →</a>
         </article>
 
         <article class="project-card">
@@ -432,18 +483,6 @@
             <span class="tag">ECS</span><span class="tag">DI</span><span class="tag">Mobile</span>
           </div>
           <a class="project-link" href="https://github.com/gritsenkoandrey/swipe-elements-unity" target="_blank" rel="noopener" data-i18n="proj.link">View on GitHub →</a>
-        </article>
-
-        <article class="project-card">
-          <div class="project-head">
-            <h3>ChessRules</h3>
-            <a href="https://github.com/gritsenkoandrey/ChessRules" target="_blank" rel="noopener">↗</a>
-          </div>
-          <p data-i18n="proj4.desc">A standalone chess rules &amp; move‑validation library, decoupled from any rendering layer. MIT licensed.</p>
-          <div class="tags">
-            <span class="tag">C#</span><span class="tag">Library</span><span class="tag">MIT</span>
-          </div>
-          <a class="project-link" href="https://github.com/gritsenkoandrey/ChessRules" target="_blank" rel="noopener" data-i18n="proj.link">View on GitHub →</a>
         </article>
 
         <article class="project-card">

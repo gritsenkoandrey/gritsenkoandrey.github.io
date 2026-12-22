@@ -5,6 +5,7 @@
       'nav.skills': 'Skills',
       'nav.experience': 'Experience',
       'nav.games': 'Games',
+      'nav.ai': 'AI Games',
       'nav.projects': 'Projects',
       'nav.play': 'Play',
       'nav.education': 'Education',
@@ -94,17 +95,26 @@
       'games.indie2.meta': '★ 5.0 · New · iOS',
       'games.view': 'View →',
 
+      'ai.title': 'Solo Game Development with AI',
+      'ai.sub': 'I build games solo, from idea to finished build, covering game design, 2D and 3D art, and code with the help of AI agents. To do that, I orchestrate their work and create my own tools.',
+      'ai.play': 'Play on Playgama →',
+      'ai.clay.alt': 'Clay Match cover: three smiling clay blocks stacked in a greenhouse',
+      'ai.clay.desc': 'A match‑3 puzzle about emptying the whole board: swap clay characters or slide them into free cells, planning around gravity and a limited number of moves.',
+      'ai.harbor.alt': 'Harbor Jam cover: an orange tugboat and other toy‑like ships on a water grid',
+      'ai.harbor.desc': 'A logic puzzle set in a crowded harbor: each ship sails only where its bow points, so you need to work out the order that frees them all, against the clock.',
+      'ai.tester.desc': 'An LLM agent that plays a Unity game in Play Mode, catches errors and writes a report with per‑level analytics. A solver can take over complex levels.',
+
       'projects.title': 'Open‑Source Projects',
       'projects.sub': 'A selection from my GitHub — architecture, tooling and multiplayer.',
       'projects.more': 'See all repositories on GitHub →',
       'proj.link': 'View on GitHub →',
 
-      'proj1.desc': 'A top‑down shooter built with Addressables, VContainer, UniTask, UniRx, Cinemachine, DOTween, NavMesh and URP.',
+      'proj7.desc': 'A desktop task tracker for people and AI agents: a Kanban board, Markdown docs and a CLI agents use to claim tasks and submit reports. All data stays local.',
+      'proj8.desc': "An Orca plugin with a script tree, search, Rider‑style C# navigation and one‑click sharing of code with an agent's chat. Built for Unity projects.",
       'proj2.desc': 'A real‑time multiplayer shooter split into two repos — Unity client and an authoritative Colyseus server.',
       'proj2.client': 'Client →',
       'proj2.server': 'Server →',
       'proj3.desc': 'A mobile match‑3 game built on an ECS + dependency‑injection architecture.',
-      'proj4.desc': 'A standalone chess rules &amp; move‑validation library, decoupled from any rendering layer. MIT licensed.',
       'proj5.desc': 'A UI Toolkit–based PlayerPrefs editor and viewer for the Unity Editor — a real production tool, not a demo.',
       'proj6.desc': 'A simple, reliable backend for game apps: authentication, authorization and game‑progress persistence.',
 
@@ -144,6 +154,7 @@
       'nav.skills': 'Навыки',
       'nav.experience': 'Опыт',
       'nav.games': 'Игры',
+      'nav.ai': 'AI‑игры',
       'nav.projects': 'Проекты',
       'nav.play': 'Игра',
       'nav.education': 'Образование',
@@ -233,17 +244,26 @@
       'games.indie2.meta': '★ 5.0 · Новинка · iOS',
       'games.view': 'Открыть →',
 
+      'ai.title': 'Игры под ключ с AI',
+      'ai.sub': 'Делаю игры в одиночку, от идеи до готового билда: геймдизайн, 2D‑ и 3D‑графику и код закрываю сам с помощью AI‑агентов. Для этого оркестрирую их работу и создаю собственные инструменты.',
+      'ai.play': 'Играть на Playgama →',
+      'ai.clay.alt': 'Обложка Clay Match: три улыбающихся глиняных кубика в оранжерее',
+      'ai.clay.desc': 'Головоломка «три в ряд», в которой нужно убрать с поля всё: меняйте глиняных героев местами или сдвигайте их в свободные клетки, учитывая гравитацию и лимит ходов.',
+      'ai.harbor.alt': 'Обложка Harbor Jam: оранжевый буксир и другие игрушечные корабли на водной сетке',
+      'ai.harbor.desc': 'Логическая головоломка про затор в порту: каждый корабль плывёт только туда, куда смотрит его нос, поэтому нужно на время подобрать порядок, который освободит всех.',
+      'ai.tester.desc': 'LLM‑агент, который сам играет в Unity‑игру в Play Mode, ловит ошибки и пишет отчёт с аналитикой по уровням. Сложные уровни может проходить солвер.',
+
       'projects.title': 'Open-Source проекты',
       'projects.sub': 'Подборка с моего GitHub — архитектура, инструменты и мультиплеер.',
       'projects.more': 'Все репозитории на GitHub →',
       'proj.link': 'Открыть на GitHub →',
 
-      'proj1.desc': 'Шутер с видом сверху на Addressables, VContainer, UniTask, UniRx, Cinemachine, DOTween, NavMesh и URP.',
+      'proj7.desc': 'Десктопный таск‑трекер для людей и AI‑агентов: канбан, Markdown‑документы и CLI, через который агенты берут задачи и сдают отчёты. Данные хранятся локально.',
+      'proj8.desc': 'Плагин для Orca: дерево скриптов, поиск, навигация по C#‑коду в стиле Rider и отправка фрагментов агенту в чат. Сделан для Unity‑проектов.',
       'proj2.desc': 'Мультиплеерный шутер в реальном времени, разбитый на два репозитория — клиент на Unity и авторитетный сервер на Colyseus.',
       'proj2.client': 'Клиент →',
       'proj2.server': 'Сервер →',
       'proj3.desc': 'Мобильная match-3 игра на архитектуре ECS + dependency injection.',
-      'proj4.desc': 'Самостоятельная библиотека шахматных правил и валидации ходов, не привязанная к слою рендеринга. Лицензия MIT.',
       'proj5.desc': 'Редактор и просмотрщик PlayerPrefs для Unity Editor на UI Toolkit — реальный продакшн-инструмент, а не демо.',
       'proj6.desc': 'Простой и надёжный бэкенд для игровых приложений: аутентификация, авторизация и сохранение прогресса.',
 
@@ -304,6 +324,11 @@
       var key = el.getAttribute('data-i18n');
       var val = t(key);
       if (val) el.innerHTML = val;
+    }
+    var altNodes = scope.querySelectorAll('[data-i18n-alt]');
+    for (var a = 0; a < altNodes.length; a++) {
+      var alt = t(altNodes[a].getAttribute('data-i18n-alt'));
+      if (alt) altNodes[a].setAttribute('alt', alt);
     }
     document.documentElement.lang = current;
 
